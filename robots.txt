@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://picbackground-remove.pages.dev/sitemap.xml
